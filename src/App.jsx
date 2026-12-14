@@ -1,17 +1,13 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import { Button } from './components/Button';
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-    <h1>My custom component library</h1>
-    </>
-  )
+    <main style={{ padding: 32 }}>
+      <h1>React Custom UI</h1>
+      <Button onClick={() => alert('Button clicked!')}>Primary button</Button>
+      <Button variant="secondary">Secondary button</Button>
+    </main>
+  );
 }
 
-export default App
+export default App;

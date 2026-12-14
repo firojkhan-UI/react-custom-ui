@@ -1,0 +1,17 @@
+.rc-button {
+  border: 0;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.rc-button--primary {
+  color: white;
+  background: #2563eb;
+}
+
+.rc-button--secondary {
+  color: #1f2937;
+  background: #e5e7eb;
+}
