@@ -20,8 +20,8 @@
     "preview": "vite preview"
   },
   "peerDependencies": {
-    "react": ">=19",
-    "react-dom": ">=19"
+    "react": ">=16",
+    "react-dom": ">=16"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
